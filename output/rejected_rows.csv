@@ -1,0 +1,11 @@
+line_number,order_id,error_type,reason
+7,ORD-1002,DuplicateOrderError,order_id 'ORD-1002' already ingested
+8,ORD-1007,InvalidAmountError,"unit_price must be a positive number, got -199.00"
+9,ORD-1008,InvalidDateError,"order_date must be YYYY-MM-DD, got '2024-13-45'"
+10,ORD-1009,MissingFieldError,Missing required field: 'customer_id'
+12,ORD-1011,InvalidDateError,"order_date must be YYYY-MM-DD, got '03/15/2024'"
+13,ORD-1012,InvalidStatusError,"status 'shipped_maybe' not in [completed, pending, cancelled, refunded]"
+15,ORD-1014,InvalidAmountError,"quantity must be positive, got 0"
+16,ORD-1015,InvalidAmountError,"unit_price must be numeric, got 'expensive'"
+18,ORD-1005,DuplicateOrderError,order_id 'ORD-1005' already ingested
+20,ORD-1018,MissingFieldError,Missing required field: 'order_date'
